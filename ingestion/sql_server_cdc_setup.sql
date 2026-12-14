@@ -1,0 +1,1 @@
+-- SQL Server change data capture setup for the lakehouse ingestion pipeline.
